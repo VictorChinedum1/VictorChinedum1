@@ -9,7 +9,7 @@ I build tools that protect focus, explore AI assistants that run privately
 on your own machine, and study the physics and calculus underneath it all.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-chinedu-a8020a238/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Ceedd-1F3D2B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VictorChinedum1/ceedd-portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Ceedd-1F3D2B?style=for-the-badge&logo=github&logoColor=white)](https://victorchinedum1.github.io/ceedd-portfolio/)
 
 </div>
 
